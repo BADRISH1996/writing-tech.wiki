@@ -1,5 +1,5 @@
 # **TECHNICAL WRINTING WORK SAMPLE BY BADREESH SEMWAL**
-Following type of work samples are submitted by BADREESH SEMWAL.
+Following type of work samples are created by BADREESH SEMWAL.
 
 ## **List of Work Samples**
 |work sample name|specific software name|
