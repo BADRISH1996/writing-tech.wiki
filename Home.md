@@ -7,7 +7,7 @@ Following type of work samples are submitted by BADREESH SEMWAL.
 |concept/functional document|miscoroft word|
 |task oriented document|calculator|
 ### **Graphics to show how other technical writers see my work**
-[eyes](https://github.com/BADRISH1996/writing-tech/blob/main/eyes.png)
+![eyes](https://github.com/BADRISH1996/writing-tech/blob/main/eyes.png)
 
 #### _**contact us**_
 [badreesh.semwal1@gmail.com](mailto:badreesh.semwal1@gmail.com)
