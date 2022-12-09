@@ -6,7 +6,9 @@ Following type of work samples are submitted by BADREESH SEMWAL.
 --|--
 |concept/functional document|miscoroft word|
 |task oriented document|calculator|
-### **Title 3**
+### **Graphics to show how other technical writers see my work**
+https://github.com/BADRISH1996/writing-tech/blob/main/Screenshot%20(66).png
 
-#### _Title 4_
-Welcome to the writing-tech wiki!
+#### _**contact us**_
+[badreesh.semwal1@gmail.com](mailto:badreesh.semwal1@gmail.com)
+
